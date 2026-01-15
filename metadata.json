@@ -1,0 +1,7 @@
+{
+  "name": "LocalDrive - Private File Manager",
+  "description": "A high-performance, database-free file explorer that mirrors your local storage with a modern Google Drive-inspired interface. Built with React, Tailwind CSS, and a secure Node.js backend.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
